@@ -25,8 +25,8 @@ function App() {
     <div className="app-layout">
       <Navbar activeSection={activeSection} onNavigate={setActiveSection} />
 
-      <main className="main-content">
-        <ActiveComponent />
+      <main className={activeSection === 'inicio' ? 'main-content main-content--full' : 'main-content'}>
+        <ActiveComponent onNavigate={setActiveSection} />
       </main>
 
       <Footer />
