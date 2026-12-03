@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Dragon Roll">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b2420"/>
+      <stop offset="100%" stop-color="#1f1a17"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg1)"/>
+  <ellipse cx="200" cy="175" rx="140" ry="58" fill="#f6efe8" stroke="#c84b31" stroke-width="4"/>
+  <ellipse cx="200" cy="175" rx="122" ry="44" fill="#faf7f2"/>
+  <g transform="translate(110, 130)">
+    <rect x="0" y="18" width="48" height="38" rx="12" fill="#231c18"/>
+    <rect x="4" y="22" width="40" height="30" rx="9" fill="#ffffff"/>
+    <circle cx="24" cy="37" r="10" fill="#f48c72"/>
+    <path d="M8 18 Q24 6 40 18" fill="#5e8c49"/>
+  </g>
+  <g transform="translate(176, 126)">
+    <rect x="0" y="18" width="48" height="38" rx="12" fill="#231c18"/>
+    <rect x="4" y="22" width="40" height="30" rx="9" fill="#ffffff"/>
+    <circle cx="24" cy="37" r="10" fill="#f48c72"/>
+    <path d="M8 18 Q24 6 40 18" fill="#6ca154"/>
+  </g>
+  <g transform="translate(242, 130)">
+    <rect x="0" y="18" width="48" height="38" rx="12" fill="#231c18"/>
+    <rect x="4" y="22" width="40" height="30" rx="9" fill="#ffffff"/>
+    <circle cx="24" cy="37" r="10" fill="#f48c72"/>
+    <path d="M8 18 Q24 6 40 18" fill="#5e8c49"/>
+  </g>
+  <path d="M115 142 Q155 128 195 142 T275 142" fill="none" stroke="#6b2e1f" stroke-width="3" stroke-linecap="round"/>
+  <line x1="85" y1="88" x2="315" y2="70" stroke="#c84b31" stroke-width="5" stroke-linecap="round"/>
+  <line x1="90" y1="100" x2="318" y2="85" stroke="#dca091" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tonkotsu Ramen">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d221c"/>
+      <stop offset="100%" stop-color="#1c1512"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg2)"/>
+  <path d="M90 140 Q90 245 200 245 Q310 245 310 140 Z" fill="#c84b31"/>
+  <ellipse cx="200" cy="140" rx="110" ry="34" fill="#1f1a17" stroke="#f48c72" stroke-width="4"/>
+  <ellipse cx="200" cy="142" rx="98" ry="27" fill="#f3d8a7"/>
+  <path d="M135 144 Q165 130 195 146 T255 144" fill="none" stroke="#e4b45c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M145 154 Q175 142 205 154 T260 152" fill="none" stroke="#e4b45c" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="155" cy="134" rx="22" ry="13" fill="#b86b43" stroke="#854526" stroke-width="2"/>
+  <ellipse cx="240" cy="133" rx="18" ry="12" fill="#ffffff"/>
+  <circle cx="240" cy="133" r="7" fill="#f59e0b"/>
+  <circle cx="195" cy="126" r="4" fill="#5e8c49"/>
+  <circle cx="207" cy="129" r="3.5" fill="#5e8c49"/>
+  <circle cx="187" cy="132" r="3.5" fill="#5e8c49"/>
+  <path d="M165 92 Q158 76 168 62" fill="none" stroke="#f6efe8" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+  <path d="M200 88 Q193 70 203 55" fill="none" stroke="#f6efe8" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+  <path d="M235 92 Q228 76 238 62" fill="none" stroke="#f6efe8" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+</svg>
