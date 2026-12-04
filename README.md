@@ -77,13 +77,11 @@ Si se desea tener el repositorio en local, solo se necesita hacer una copia del 
 3. Instala las dependencias con el comando: `npm install`
 4. Corre la página en local con: `npm run dev`<br/>
 
-Si solo quieres utilizar la página, ingresa al siguiente link: xxx
-
 ## **Enlace a evidencias**
 [https://docs.google.com/document/d/1Nua872KrhvpjvGRa8GAxDP0q6NtX8XwEQSg7GiUHHKM/edit?usp=sharing](https://docs.google.com/document/d/1Nua872KrhvpjvGRa8GAxDP0q6NtX8XwEQSg7GiUHHKM/edit?usp=sharing) 
 
 ## **Conclusiones**
-*Moisés Alejandro Fernández Hernández*: xx <br/>
-*Laura Alejandra Santana Martinez*: xx <br/>
-*Yara Susana Vera Godinez*: xx <br/>
-*Cesar Emanuel Hernandez Perez*: xx
+**Moisés Alejandro Fernández Hernández**: Trabajar con una IA asistente agilizó de forma notable el diseño y la estructuración de las vistas de Inicio, Menú, Sucursales y Contacto en React, permitiendo transformar ideas breves en componentes funcionales y visualmente consistentes en poco tiempo. Además, el proceso dejó ver la importancia de dar contexto preciso como seleccionar el workspace correcto y detallar los estilos existentes en el prompt para que el código generado se integre sin fricciones con el proyecto real. De esta manera, el asistente funciona como un apoyo práctico para acelerar la maquetación y resolver dudas técnicas, manteniendo siempre el criterio del desarrollador para validar, ajustar y escalar el resultado final.<br/>
+**Laura Alejandra Santana Martinez**: El utilizar Antigravity para este proyecto me hace ver que puede llegar a ser un poco mas complicado si es que tienes la idea de que quieres pero no sabes como pedirlo, porque si visualizas en tu cabeza que quieres y sabes hacerlo pero no sabes decir que quieres hacer entonces se te hace un poco complicado pedirle a una IA que lo haga, igualmente agarrando las palabras correctas se puede tornar algo fácil, pues te hace toda la estructura también y facilita mas esa parte. <br/>
+**Yara Susana Vera Godinez**: El usar Antigravity al hacer el proyecto facilitó demasiado su desarrollo, me sorprendió que con un solo prompt y esperando poquitos minutos puede realizar una página web funcional. Es importante también saber cúal es el prompt ideal y darle el contexto necesario para que lo realice bien, porque también puede salirse de control y afectar archivos que ya estaban bien. Considero que funciona bien como herramienta, pero es bueno entender cómo funciona todo por detrás para corregir errores o incluso detectar vulnerabilidades.<br/>
+**Cesar Emanuel Hernandez Perez**: Al final de este proyecto puedo ver lo útil y lo rápido que es implementar todos los conocimientos adquiridos, si bien la IA resuelve gran parte de la chamba, el hecho es que lo creamos nosotros desde cero, que las ideas, el funcionamiento y toda la app salga de nosotros, ya que así tendremos más control, con las implementación de esta herramientas el tiempo de desarrollo se acorta muchísimo pero es necesario saber qué es lo que nos está generando, en sí sintió un poco raro y hasta mal el ver como algo que me tardaria unos dias, lo hizo en 10 minutos. 

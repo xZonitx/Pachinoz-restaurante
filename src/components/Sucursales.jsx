@@ -2,7 +2,7 @@ const SUCURSALES = [
   {
     id: 'santa-teresa',
     nombre: 'Santa Teresa',
-    direccion: 'Calle Morelos #54, Santa Teresa, Jalisco - CP: 45430',
+    direccion: 'Calle Morelos #54, Santa Teresa, Zapotlanejo, Jalisco',
     horario: 'Lunes a Sábado\n1:00 PM a 10:30 PM',
   },
   {
