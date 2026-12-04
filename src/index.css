@@ -91,9 +91,12 @@ body {
   font-family: var(--font-sans);
   background-color: var(--bg-page);
   background-image:
-    radial-gradient(circle at 12% 14%, rgba(232, 122, 97, 0.1) 0%, transparent 42%),
-    radial-gradient(circle at 88% 82%, rgba(200, 75, 49, 0.08) 0%, transparent 46%);
-  background-attachment: fixed;
+    url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%239e4731' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='0.14'%3E%3C!-- Rollo de sushi --%3E%3Cellipse cx='42' cy='42' rx='16' ry='10'/%3E%3Cpath d='M26 42v12c0 5.5 7.2 10 16 10s16-4.5 16-10V42'/%3E%3Ccircle cx='42' cy='42' r='4'/%3E%3C!-- Palillos cruzados --%3E%3Cpath d='M118 24l36 28M124 20l30 34'/%3E%3C!-- Onda japonesa Seigaiha --%3E%3Cpath d='M24 134a16 16 0 0 1 32 0M30 134a10 10 0 0 1 20 0M36 134a4 4 0 0 1 8 0'/%3E%3C!-- Tazon de ramen minimalista --%3E%3Cpath d='M116 122h40c0 12-9 20-20 20s-20-8-20-20z'/%3E%3Cpath d='M124 114c2-4 6-4 8 0s6 4 8 0 6-4 8 0'/%3E%3C!-- Hojita / bambu --%3E%3Cpath d='M86 84c6-8 14-8 18 0-6 8-14 8-18 0z'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(circle at 12% 14%, rgba(232, 122, 97, 0.1) 0%, transparent 28%),
+    radial-gradient(circle at 88% 82%, rgba(200, 75, 49, 0.08) 0%, transparent 30%);
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-size: 180px 180px, auto, auto;
+  background-attachment: scroll, fixed, fixed;
   color: var(--text-primary);
   line-height: 1.65;
   min-height: 100vh;
